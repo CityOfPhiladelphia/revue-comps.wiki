@@ -1,4 +1,4 @@
-### ESLint: `babel-eslint`
+ESLint: `babel-eslint`
 
 ### Custom linting rules:
 
