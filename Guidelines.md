@@ -16,7 +16,7 @@ Components should inherit most styles from the [phila standards css package](htt
 
 ESLint: `babel-eslint`
 
-### Custom linting rules:
+#### Custom linting rules:
 
 ```
 rules: {
