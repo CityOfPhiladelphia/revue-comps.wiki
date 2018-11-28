@@ -1,4 +1,5 @@
 ESLint: `babel-eslint`
+
 Custom linting rules:
 
 ```
