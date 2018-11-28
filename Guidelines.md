@@ -1,9 +1,10 @@
 File Naming Convention: `PhilaComponentName.vue`
 
-### Components must be:
-- single file (template, script, style)
-- self-contained
-- independent of the store
+### Components must:
+- be single file (template, script, style)
+- be self-contained
+- be independent of the store
+- have a readme file with name/desc/dependencies
 
 ### Component props must have a:
 - type
@@ -11,6 +12,8 @@ File Naming Convention: `PhilaComponentName.vue`
 
 ### Components styling
 Components should inherit most styles from the [phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css). Extra style should be contained within the component itself.
+
+###
 
 ### Linting
 
