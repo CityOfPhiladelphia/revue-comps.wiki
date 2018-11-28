@@ -21,7 +21,9 @@ rules: {
 }
 ```
 
+Naming Convention: `PhilaComponentName`
 
-### Component Props must have a:
+### Component props must have a:
 - type
 - default value
+
