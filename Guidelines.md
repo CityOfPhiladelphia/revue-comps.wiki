@@ -1,6 +1,6 @@
-ESLint: `babel-eslint`
+### ESLint: `babel-eslint`
 
-Custom linting rules:
+### Custom linting rules:
 
 ```
 rules: {
@@ -20,3 +20,8 @@ rules: {
    }]
 }
 ```
+
+
+### Component Props must have a:
+- type
+- default value
