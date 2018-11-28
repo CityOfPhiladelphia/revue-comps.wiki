@@ -23,8 +23,9 @@ ESLint: `babel-eslint`
 
 ```
 rules: {
-  'jsx-quotes': ["error", "prefer-single"],
-  'semi': ["error", "never"],
+  'vue/name-property-casing': ['error', 'PascalCase|kebab-case'],
+  'jsx-quotes': ['error', 'prefer-single'],
+  'semi': ['error', 'never'],
   'no-console': process.env.NODE_ENV === 'production' ? 'error' : 'off',
   'no-debugger': process.env.NODE_ENV === 'production' ? 'error' : 'off',
   'vue/max-attributes-per-line': 'off',
