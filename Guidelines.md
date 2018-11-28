@@ -32,4 +32,4 @@ rules: {
 - independent of the store
 
 ### Components styling
-Components should inherit most styles from ([phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css).
+Components should inherit most styles from [phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css).
