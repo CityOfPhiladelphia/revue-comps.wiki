@@ -1,3 +1,5 @@
+File Naming Convention: `PhilaComponentName`
+
 ESLint: `babel-eslint`
 
 ### Custom linting rules:
@@ -20,8 +22,6 @@ rules: {
    }]
 }
 ```
-
-File Naming Convention: `PhilaComponentName`
 
 ### Component props must have a:
 - type
