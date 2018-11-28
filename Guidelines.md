@@ -21,7 +21,7 @@ rules: {
 }
 ```
 
-Naming Convention: `PhilaComponentName`
+File Naming Convention: `PhilaComponentName`
 
 ### Component props must have a:
 - type
