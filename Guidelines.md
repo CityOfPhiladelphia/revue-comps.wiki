@@ -27,3 +27,9 @@ rules: {
 - type
 - default value
 
+### Components must be:
+- self-contained
+- independent of the store
+
+### Components styling
+Components should inherit most styles from ([phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css).
