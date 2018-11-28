@@ -1,4 +1,5 @@
-File Naming Convention: `PhilaComponentName`
+File Naming Convention: `PhilaComponentName.vue`
+
 
 ESLint: `babel-eslint`
 
@@ -28,8 +29,9 @@ rules: {
 - default value
 
 ### Components must be:
+- single file (template, script, style)
 - self-contained
 - independent of the store
 
 ### Components styling
-Components should inherit most styles from [phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css).
+Components should inherit most styles from the [phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css). Extra style should be contained within the component itself.
