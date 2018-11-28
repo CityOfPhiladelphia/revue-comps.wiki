@@ -12,6 +12,7 @@ File Naming Convention: `PhilaComponentName.vue`
 ### Components styling
 Components should inherit most styles from the [phila standards css package](https://www.npmjs.com/package/@cityofphiladelphia/phila-app-css). Extra style should be contained within the component itself.
 
+### Linting
 
 ESLint: `babel-eslint`
 
