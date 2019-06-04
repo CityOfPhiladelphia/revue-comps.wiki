@@ -1,5 +1,7 @@
 File Naming Convention: `PhilaComponentName.vue`
 
+### Follow the City Of [Philadelphia Code Style Guidelines](https://phila.city/display/appdev/Code+Style+Guidelines)
+
 ### Components must:
 - be single file (template, script, style)
 - be self-contained
